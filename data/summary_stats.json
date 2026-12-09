@@ -1,0 +1,278 @@
+{
+  "benchmark": "FrontierMath-1K (arXiv Research Math QA, Qwen3.8-27B unhinted 0% pool)",
+  "total_evaluated_problems": 1000,
+  "hy4_correct_count": 724,
+  "hy4_error_count": 276,
+  "hy4_overall_accuracy": 0.724,
+  "error_status_breakdown": {
+    "completed": 275,
+    "timeout": 1
+  },
+  "solver": {
+    "model": "Hy-dev1016-R2",
+    "configured_reasoning_effort": "xhigh",
+    "effective_backend_effort": "high",
+    "codex_version": "0.164.0",
+    "sandbox_tools": "Python 3.12 (NumPy, SciPy, SymPy, NetworkX, Z3) + SageMath 9.5 (offline, no internet)",
+    "timeout_sec": 14400
+  },
+  "judge": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "protocol": "matharena-answer-judge-custom-model-v1"
+  },
+  "errors_by_field": {
+    "geometry": {
+      "errors": 83,
+      "total_in_1k": 277,
+      "error_rate": 0.2996,
+      "hy4_accuracy_in_1k": 0.7004
+    },
+    "algebra": {
+      "errors": 51,
+      "total_in_1k": 198,
+      "error_rate": 0.2576,
+      "hy4_accuracy_in_1k": 0.7424
+    },
+    "discrete": {
+      "errors": 28,
+      "total_in_1k": 178,
+      "error_rate": 0.1573,
+      "hy4_accuracy_in_1k": 0.8427
+    },
+    "analysis": {
+      "errors": 56,
+      "total_in_1k": 177,
+      "error_rate": 0.3164,
+      "hy4_accuracy_in_1k": 0.6836
+    },
+    "unknown": {
+      "errors": 33,
+      "total_in_1k": 89,
+      "error_rate": 0.3708,
+      "hy4_accuracy_in_1k": 0.6292
+    },
+    "other": {
+      "errors": 25,
+      "total_in_1k": 81,
+      "error_rate": 0.3086,
+      "hy4_accuracy_in_1k": 0.6914
+    }
+  },
+  "errors_by_qwen27b_hint_solved": {
+    "False": {
+      "errors": 205,
+      "total_in_1k": 604,
+      "error_rate": 0.3394,
+      "hy4_accuracy_in_1k": 0.6606
+    },
+    "True": {
+      "errors": 71,
+      "total_in_1k": 396,
+      "error_rate": 0.1793,
+      "hy4_accuracy_in_1k": 0.8207
+    }
+  },
+  "errors_by_primary_category": {
+    "math.DG": {
+      "errors": 19,
+      "total_in_1k": 63,
+      "hy4_accuracy_in_1k": 0.6984
+    },
+    "math.GT": {
+      "errors": 18,
+      "total_in_1k": 47,
+      "hy4_accuracy_in_1k": 0.617
+    },
+    "cs.IT": {
+      "errors": 17,
+      "total_in_1k": 56,
+      "hy4_accuracy_in_1k": 0.6964
+    },
+    "math.AT": {
+      "errors": 15,
+      "total_in_1k": 41,
+      "hy4_accuracy_in_1k": 0.6341
+    },
+    "math.NT": {
+      "errors": 15,
+      "total_in_1k": 57,
+      "hy4_accuracy_in_1k": 0.7368
+    },
+    "math.OC": {
+      "errors": 15,
+      "total_in_1k": 33,
+      "hy4_accuracy_in_1k": 0.5455
+    },
+    "math.AG": {
+      "errors": 14,
+      "total_in_1k": 81,
+      "hy4_accuracy_in_1k": 0.8272
+    },
+    "math.CO": {
+      "errors": 14,
+      "total_in_1k": 103,
+      "hy4_accuracy_in_1k": 0.8641
+    },
+    "math.NA": {
+      "errors": 13,
+      "total_in_1k": 23,
+      "hy4_accuracy_in_1k": 0.4348
+    },
+    "math.CV": {
+      "errors": 12,
+      "total_in_1k": 33,
+      "hy4_accuracy_in_1k": 0.6364
+    },
+    "math.SG": {
+      "errors": 12,
+      "total_in_1k": 27,
+      "hy4_accuracy_in_1k": 0.5556
+    },
+    "cs.LG": {
+      "errors": 9,
+      "total_in_1k": 12,
+      "hy4_accuracy_in_1k": 0.25
+    },
+    "math.RT": {
+      "errors": 9,
+      "total_in_1k": 37,
+      "hy4_accuracy_in_1k": 0.7568
+    },
+    "math.GR": {
+      "errors": 7,
+      "total_in_1k": 32,
+      "hy4_accuracy_in_1k": 0.7812
+    },
+    "math.DS": {
+      "errors": 6,
+      "total_in_1k": 14,
+      "hy4_accuracy_in_1k": 0.5714
+    },
+    "math.FA": {
+      "errors": 6,
+      "total_in_1k": 16,
+      "hy4_accuracy_in_1k": 0.625
+    },
+    "math.KT": {
+      "errors": 6,
+      "total_in_1k": 12,
+      "hy4_accuracy_in_1k": 0.5
+    },
+    "math.PR": {
+      "errors": 6,
+      "total_in_1k": 23,
+      "hy4_accuracy_in_1k": 0.7391
+    },
+    "math.QA": {
+      "errors": 6,
+      "total_in_1k": 22,
+      "hy4_accuracy_in_1k": 0.7273
+    },
+    "math.ST": {
+      "errors": 6,
+      "total_in_1k": 24,
+      "hy4_accuracy_in_1k": 0.75
+    },
+    "cs.DS": {
+      "errors": 4,
+      "total_in_1k": 8,
+      "hy4_accuracy_in_1k": 0.5
+    },
+    "math.AC": {
+      "errors": 4,
+      "total_in_1k": 24,
+      "hy4_accuracy_in_1k": 0.8333
+    },
+    "math.CT": {
+      "errors": 4,
+      "total_in_1k": 12,
+      "hy4_accuracy_in_1k": 0.6667
+    },
+    "math.LO": {
+      "errors": 4,
+      "total_in_1k": 10,
+      "hy4_accuracy_in_1k": 0.6
+    },
+    "math.RA": {
+      "errors": 4,
+      "total_in_1k": 24,
+      "hy4_accuracy_in_1k": 0.8333
+    },
+    "stat.ML": {
+      "errors": 4,
+      "total_in_1k": 7,
+      "hy4_accuracy_in_1k": 0.4286
+    },
+    "cs.DM": {
+      "errors": 3,
+      "total_in_1k": 16,
+      "hy4_accuracy_in_1k": 0.8125
+    },
+    "math.AP": {
+      "errors": 3,
+      "total_in_1k": 26,
+      "hy4_accuracy_in_1k": 0.8846
+    },
+    "math.CA": {
+      "errors": 3,
+      "total_in_1k": 13,
+      "hy4_accuracy_in_1k": 0.7692
+    },
+    "math.MG": {
+      "errors": 3,
+      "total_in_1k": 27,
+      "hy4_accuracy_in_1k": 0.8889
+    },
+    "math.SP": {
+      "errors": 3,
+      "total_in_1k": 10,
+      "hy4_accuracy_in_1k": 0.7
+    },
+    "quant-ph": {
+      "errors": 3,
+      "total_in_1k": 12,
+      "hy4_accuracy_in_1k": 0.75
+    },
+    "math.OA": {
+      "errors": 2,
+      "total_in_1k": 9,
+      "hy4_accuracy_in_1k": 0.7778
+    },
+    "cond-mat.mes-hall": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "cs.CC": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "cs.CE": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "cs.CG": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "cs.CL": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "nlin.CG": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    },
+    "stat.ME": {
+      "errors": 1,
+      "total_in_1k": 1,
+      "hy4_accuracy_in_1k": 0.0
+    }
+  }
+}
